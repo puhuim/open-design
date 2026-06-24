@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "handoff-nth-operations-dashboard-redesign-mqscb6ci",
+  "title": "Handoff: NTH Operations Dashboard redesign",
+  "version": "0.1.0",
+  "description": "The redesign ships **two switchable visual skins** that share one DOM: - **SaaS** — rounded cards (8–12px), soft shadows, brand-green accents, card-based dashboard. - **Editorial** — square corners (2px), hairline rules,",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

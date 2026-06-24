@@ -1,0 +1,19 @@
+{
+  "candidateId": "7928eb70-13c1-44ae-8304-7e85e7ba4725",
+  "projectId": "de1f94e1-ecf2-4f9a-823d-dbdc38b7c097",
+  "runId": "4648bfab-1715-4cdf-8298-cb35eeae6d32",
+  "conversationId": "002ae793-ca66-4579-93a5-9d2e25d2b156",
+  "provenance": {
+    "summary": "Detected from docs/design-handoff-README.md after a successful run.",
+    "detectedAt": 1782321667290
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "docs/design-handoff-README.md",
+      "label": "docs/design-handoff-README.md",
+      "size": 11452,
+      "copied": true
+    }
+  ]
+}
